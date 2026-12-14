@@ -1,0 +1,25 @@
+{
+  "name": "@velozitty/commons",
+  "version": "1.0.0",
+  "description": "Shared foundation library for Velozitty services: fail-fast configuration, KSUID identifiers, Redis pooling and pub/sub, PostgreSQL pools with AbstractModel persistence, and transactional SMTP delivery.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./redis": "./src/redis/index.js",
+    "./smtp": "./src/smtp/index.js",
+    "./storage": "./src/storage/index.js",
+    "./util": "./src/util/index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@velozitty/telemetry": "file:../telemetry",
+    "ioredis": "^5.4.1",
+    "nodemailer": "^6.9.15",
+    "pg": "^8.12.0"
+  }
+}
